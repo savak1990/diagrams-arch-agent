@@ -1,0 +1,9 @@
+# Core libs
+mcp>=0.1.0
+strands-agents>=1.0.0
+strands-agents-tools>=0.2.0
+
+# You also need the `uv` CLI on your system for `uvx` (installed separately)
+# Install MCP servers with:
+#   uv tool install awslabs.aws-documentation-mcp-server
+#   uv tool install awslabs.aws-diagram-mcp-server
